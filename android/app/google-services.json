@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "353493810908",
+    "project_id": "authify-75e99",
+    "storage_bucket": "authify-75e99.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:353493810908:android:fff38f1ef9a2972d873e19",
+        "android_client_info": {
+          "package_name": "com.example.authify_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCv0reGYyZSMiJ-S4smTlqOFIO7f-kcXaE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
